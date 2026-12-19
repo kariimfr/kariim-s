@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KARIIM.ID">
+  <rect width="64" height="64" rx="14" fill="#111110"/>
+  <path d="M19 15v34M19 33.5 36 15M25.5 29.5 41 49" fill="none" stroke="#F3EFE6" stroke-width="5.4" stroke-linecap="square"/>
+  <circle cx="48" cy="47" r="5" fill="#FF4A1C"/>
+</svg>
